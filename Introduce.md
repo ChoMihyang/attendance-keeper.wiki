@@ -1,4 +1,4 @@
-# 📋 Attendance-Kepper Wiki
+# 📋 Attendance-Keeper Wiki
 
 ### 01 サービス紹介
 
