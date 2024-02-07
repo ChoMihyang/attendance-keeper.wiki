@@ -1,1 +1,1 @@
-(作成予定)
+https://github.com/ChoMihyang/attendance-keeper/assets/62146911/944e3638-ef1f-4b9b-9644-6cefef5bd403
