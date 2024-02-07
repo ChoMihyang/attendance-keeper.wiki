@@ -1,1 +1,1 @@
-https://github.com/ChoMihyang/attendance-keeper/assets/62146911/944e3638-ef1f-4b9b-9644-6cefef5bd403
+![画面設計Ver1](https://github.com/ChoMihyang/attendance-keeper/assets/62146911/00c1de98-ccd0-4eff-9764-c0b35ce2df2a)
