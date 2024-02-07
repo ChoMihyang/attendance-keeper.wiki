@@ -1,5 +1,5 @@
 
-## 2024-02-07
+## 2024-02-07（更新）
 ![backend api 設計Ver2](https://github.com/ChoMihyang/attendance-keeper/assets/62146911/961dbc50-e4b2-439e-9f56-39de28ed2a7f)
 
 ## 2024-01-27
