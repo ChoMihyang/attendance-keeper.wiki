@@ -1,3 +1,6 @@
+## 🔗公式ドキュメント
+https://35.77.33.28:8000/redoc
+
 ## 2024-02-08（最新）
 ![backend api 設計Ver3](https://github.com/ChoMihyang/attendance-keeper/assets/62146911/2f6ef484-7931-437d-8ff0-19075f1c34a1)
 
