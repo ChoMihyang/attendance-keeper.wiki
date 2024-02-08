@@ -1,8 +1,8 @@
 
-## プロジェクト公開URL
+## 🔗 プロジェクト公開URL
 https://attendance-keeper.vercel.app/login
 
-## ご確認いただく手順
+## 📌 ご確認いただく手順
 
 ■ アカウントが**一般社員**である場合
 
