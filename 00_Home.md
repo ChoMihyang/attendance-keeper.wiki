@@ -4,8 +4,8 @@ https://attendance-keeper.vercel.app
 
 ### ※ログインが進まない場合、下記の順番でアクセスしていただけます。
 1. まず、https://35.77.33.28:8000/ のURLをご閲覧ください。
-1. 
-
+1. 画面の「Advanced」
+<img width="567" alt="解決手順2" src="https://github.com/ChoMihyang/attendance-keeper/assets/62146911/93a6fef0-69bc-4121-92ae-17b71b11aab0">
 ## 📌 ご確認いただく手順
 
 ■ アカウントが**管理者**である場合
