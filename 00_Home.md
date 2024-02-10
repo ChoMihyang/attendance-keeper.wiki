@@ -3,14 +3,29 @@
 https://attendance-keeper.vercel.app
 
 ### ※ログインが進まない場合、下記の順番でアクセスしていただけます。
-1. まず、https://35.77.33.28:8000/ のURLをご閲覧ください
-1. 画面の「Advanced」をお押しください
+1. まず、https://35.77.33.28:8000/ のURLをご閲覧ください。
+2. 画面の「Advanced」をお押しください。
+<details>
+ <summary>画像</summary>
+  <img width="500" alt="解決手順1" src="https://github.com/ChoMihyang/attendance-keeper/assets/62146911/abfabef8-b237-4b9e-b7b9-292fe6900f42">
+</details>
 
-1. 上記の続き、「Processd to 35.77.33.28（unsafe）」をお押し下さい
-<img width="500" alt="解決手順2" src="https://github.com/ChoMihyang/attendance-keeper/assets/62146911/612deb9e-6a15-4380-a675-5618d38059d0">
-1. 開いたページの内容が `{ "message" : "Hello!" }` であることをご確認ください
-<img width="500" alt="解決手順3" src="https://github.com/ChoMihyang/attendance-keeper/assets/62146911/813f7e9e-7471-46fd-bff6-c6abf2de9369">
-1. 最後に、再度　https://attendance-keeper.vercel.app　のURLをご閲覧ください
+3. 上記の続き、「Processd to 35.77.33.28（unsafe）」をお押し下さい。
+<details>
+ <summary>画像</summary>
+  <img width="500" alt="解決手順2" src="https://github.com/ChoMihyang/attendance-keeper/assets/62146911/612deb9e-6a15-4380-a675-5618d38059d0">
+</details>
+
+
+4. 開いたページの内容が `{ "message" : "Hello!" }` であることをご確認ください。
+<details>
+ <summary>画像</summary>
+  <img width="500" alt="解決手順3" src="https://github.com/ChoMihyang/attendance-keeper/assets/62146911/813f7e9e-7471-46fd-bff6-c6abf2de9369">
+</details>
+
+
+
+5. 最後に、再度　[https://attendance-keeper.vercel.app](https://attendance-keeper.vercel.app)　のURLをご閲覧いただきアクセスをお願いします。
 
 ## 📌 ご確認いただく手順
 
