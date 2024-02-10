@@ -19,7 +19,7 @@ https://attendance-keeper.vercel.app
 
 4. 開いたページの内容が `{ "message" : "Hello!" }` であることをご確認ください。
    > <details>
-   >  <summary>４の画像</summary>
+   >  <summary>画像</summary>
    >   <img width="500" alt="解決手順3" src="https://github.com/ChoMihyang/attendance-keeper/assets/62146911/813f7e9e-7471-46fd-bff6-c6abf2de9369">
    > </details>
 
