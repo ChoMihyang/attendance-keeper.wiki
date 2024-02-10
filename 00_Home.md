@@ -2,9 +2,9 @@
 ## 🔗 プロジェクト公開URL
 https://attendance-keeper.vercel.app
 
-### ※ログインが進まない場合、下記の順番でアクセスしていただけます。
+**※ログインが進まない場合、下記の順番でアクセスしていただけます。**
 1. まず、https://35.77.33.28:8000/ のURLをご閲覧ください。
-2. 画面の「Advanced」をお押しください。
+2. 開いたページにて「Advanced」をお押しください。
 <details>
  <summary>画像</summary>
   <img width="500" alt="解決手順1" src="https://github.com/ChoMihyang/attendance-keeper/assets/62146911/abfabef8-b237-4b9e-b7b9-292fe6900f42">
