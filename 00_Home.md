@@ -1,6 +1,6 @@
 
 ## 🔗 プロジェクト公開URL
-https://attendance-keeper.vercel.app/login
+https://attendance-keeper.vercel.app
 
 ## 📌 ご確認いただく手順
 
