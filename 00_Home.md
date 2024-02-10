@@ -3,9 +3,15 @@
 https://attendance-keeper.vercel.app
 
 ### ※ログインが進まない場合、下記の順番でアクセスしていただけます。
-1. まず、https://35.77.33.28:8000/ のURLをご閲覧ください。
-1. 画面の「Advanced」
-<img width="567" alt="解決手順2" src="https://github.com/ChoMihyang/attendance-keeper/assets/62146911/93a6fef0-69bc-4121-92ae-17b71b11aab0">
+1. まず、https://35.77.33.28:8000/ のURLをご閲覧ください
+1. 画面の「Advanced」をお押しください
+
+1. 上記の続き、「Processd to 35.77.33.28（unsafe）」をお押し下さい
+<img width="500" alt="解決手順2" src="https://github.com/ChoMihyang/attendance-keeper/assets/62146911/612deb9e-6a15-4380-a675-5618d38059d0">
+1. 開いたページの内容が `{ "message" : "Hello!" }` であることをご確認ください
+<img width="484" alt="解決手順3" src="https://github.com/ChoMihyang/attendance-keeper/assets/62146911/dc004265-c6d8-46b2-bb95-ba5f847c380d">
+1. 最後に、再度　https://attendance-keeper.vercel.app　のURLをご閲覧ください
+
 ## 📌 ご確認いただく手順
 
 ■ アカウントが**管理者**である場合
@@ -16,8 +22,8 @@ https://attendance-keeper.vercel.app
 1. 特定社員レコードの右側の「詳細を見る▶」をタップする
 1. バックボタン（＜）で前画面に戻り、画面上部の【ホーム】タブをタップする
 1. 「新規登録」ボタンをタップする
-1. 新規社員の情報を登録する（初期パスワード：000000）
-1. 登録したアカウントでログインして終了する
+1. 新規社員の情報を登録する（氏名は**英文字**にご入力お願いします。）
+1. 登録したアカウントでログインして終了する（初期パスワード：000000）
 
 ■ アカウントが**一般社員**である場合
 1. ログインを行い【ホーム】タブへ遷移する（※社員ID：**24020101**、パスワード：**000000**でご入力お願いします。）
