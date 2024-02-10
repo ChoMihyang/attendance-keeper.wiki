@@ -9,7 +9,7 @@ https://attendance-keeper.vercel.app
 1. 上記の続き、「Processd to 35.77.33.28（unsafe）」をお押し下さい
 <img width="500" alt="解決手順2" src="https://github.com/ChoMihyang/attendance-keeper/assets/62146911/612deb9e-6a15-4380-a675-5618d38059d0">
 1. 開いたページの内容が `{ "message" : "Hello!" }` であることをご確認ください
-<img width="484" alt="解決手順3" src="https://github.com/ChoMihyang/attendance-keeper/assets/62146911/dc004265-c6d8-46b2-bb95-ba5f847c380d">
+<img width="500" alt="解決手順3" src="https://github.com/ChoMihyang/attendance-keeper/assets/62146911/813f7e9e-7471-46fd-bff6-c6abf2de9369">
 1. 最後に、再度　https://attendance-keeper.vercel.app　のURLをご閲覧ください
 
 ## 📌 ご確認いただく手順
