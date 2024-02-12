@@ -72,4 +72,4 @@
 * 言語・ライブラリ：Python
 * フレームワーク：FastAPI
 * データベース：MySQL
-* 配布プラットフォーム：AWS RDS/EC2
+* 配布プラットフォーム（インフラ）：AWS RDS/EC2
