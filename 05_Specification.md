@@ -1,3 +1,4 @@
+# 💻画面仕様
 | 画面 | 基本要件
 |---|---|
 | <img width="900" alt="Login" src="https://github.com/ChoMihyang/attendance-keeper/assets/62146911/0dca5430-1563-42ce-901c-eeeb6f539d24"> | 📍ログイン画面<br>・社員IDとパスワード入力後「ログインへ進む」ボタンを押下すると、ホーム画面に遷移する<br>・パスワード表示/非表示アイコンをクリックしてパスワードを表示させる
