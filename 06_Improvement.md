@@ -9,7 +9,7 @@
 
 ## スキル面
 * プログラミング言語について
-   * JavaScrip async await（非同期）の概念理解
+   * JavaScript async await（非同期）の概念理解
 * IDEについて
    * ショートカットの活用　
    * フォルダとファイルの分け方理解
