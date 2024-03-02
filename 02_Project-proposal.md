@@ -69,9 +69,10 @@
 # 開発環境
 ### フロントエンド
 * 言語・ライブラリ：React.js
-* 配布プラットフォーム：Vercel
 ### バックエンド
 * 言語・ライブラリ：Python
 * フレームワーク：FastAPI
 * データベース：MySQL
-* 配布プラットフォーム（インフラ）：AWS RDS/EC2
+* インフラ：AWS RDS/EC2、tmux
+### 配布
+* Vercel
