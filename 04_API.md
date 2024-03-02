@@ -11,3 +11,4 @@ https://35.77.33.28:8000/redoc
 ![backend api 設計Ver1](https://github.com/ChoMihyang/attendance-keeper/assets/62146911/3a2e0a5b-5f96-43e6-a255-4a4f7febfad7)
 
 ## 2024-01-25（APIが決まるまで）
+<img width="1300" alt="KakaoTalk_20240302_200419087" src="https://github.com/ChoMihyang/attendance-keeper/assets/62146911/d721c290-0451-4400-81c7-9a21a981a944">
